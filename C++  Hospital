@@ -1,0 +1,49 @@
+#include <iostream>
+#include <string> // Include for string type
+using namespace std;
+
+class Patient {
+public:
+    string patientName;
+    int patientID;
+    string doctorName;
+    int doctorID;
+    string hospitalName;
+    int hospitalID;
+    string appointmentTime;
+
+    void input() {
+        cout << "Enter the patient Name: ";
+        cin >> patientName;
+        cout << "Enter the patient ID: ";
+        cin >> patientID;
+        cout << "Enter the doctor Name: ";
+        cin >> doctorName;
+        cout << "Enter the doctor ID: ";
+        cin >> doctorID;
+        cout << "Enter the hospital Name: ";
+        cin >> hospitalName;
+        cout << "Enter the hospital ID: ";
+        cin >> hospitalID;
+        cout << "Enter the appointment time: ";
+        cin >> appointmentTime;
+    }
+
+    void display() { // Added for completeness
+        cout << "\n--- Appointment Details ---" << endl;
+        cout << "Patient Name: " << patientName << endl;
+        cout << "Patient ID: " << patientID << endl;
+        cout << "Doctor Name: " << doctorName << endl;
+        cout << "Doctor ID: " << doctorID << endl;
+        cout << "Hospital Name: " << hospitalName << endl;
+        cout << "Hospital ID: " << hospitalID << endl;
+        cout << "Appointment Time: " << appointmentTime << endl;
+    }
+};
+
+int main() {
+    Patient p1;
+    p1.input();
+    p1.display();
+    return 0;
+}
